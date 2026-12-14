@@ -3,8 +3,6 @@ public:
     vector<vector<int>> diagonalSort(vector<vector<int>>& mat) {
         int m = mat.size();
         int n = mat[0].size();
-
-        // 1. Diagonals starting from the leftmost column (row = i, col = 0)
         for (int i = 0; i < m; i++) {
             int r = i, c = 0;
             vector<int> ans;
@@ -22,9 +20,6 @@ public:
                 c++;
             }
         }
-
-        // 2. Diagonals starting from the topmost row (row = 0, col = i)
-        // Starting at i = 1 since (0, 0) was already sorted above
         for (int i = 1; i < n; i++) {
             int r = 0, c = i;
             vector<int> ans;
